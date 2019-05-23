@@ -3,12 +3,14 @@
 A record is an account of event. It describes the event in it's entirety, and acts as a template for [[Transactions|transaction]]  
 
 ### Type
-`INCOME`, `EXPENSE`
+_The type of the transaction defines its nature. It basically comes down to the prefixed operator in every bank statement (+ / -)_
+
+Values : `INCOME`, `EXPENSE`
 
 ### Occurence
-`ONE_TIME`, `EVERY_DAY`, `EVERY_WEEK`, `EVERY_MONTH`, `EVERY_YEAR`
+Values : `ONE_TIME`, `EVERY_DAY`, `EVERY_WEEK`, `EVERY_MONTH`, `EVERY_YEAR`
 
 ### Amount
-_Amount of the record. Cannot be negative. Rounded to cents. Formatted with no thousands separator and `.` as the decimal separator._
+_Amount for the record. Cannot be negative. Rounded to cents. Formatted with no thousands separator and `.` as the decimal separator._
 
 Example : `2093.38`
