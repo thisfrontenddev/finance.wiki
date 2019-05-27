@@ -3,7 +3,7 @@
 A record is an account of event. It describes the event in it's entirety, and acts as a template for [[Transactions|transaction]]  
 
 ### Type
-_The type of the transaction defines its nature. It basically comes down to the prefixed operator in every bank statement (+ / -)_
+_The type of the record defines its nature. It basically comes down to the prefixed operator in every bank statement (+ / -)_
 
 Values : `INCOME`, `EXPENSE`
 
