@@ -2,6 +2,9 @@
 
 A record is an account of event. It describes the event in it's entirety, and acts as a template for [[Transactions|transaction]]  
 
+### Name
+_The name of the record. Should describes it for the user._
+
 ### Type
 _The type of the record defines its nature. It basically comes down to the prefixed operator in every bank statement (+ / -)_
 
