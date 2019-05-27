@@ -8,5 +8,10 @@ _The type of the transaction defines its nature. It basically comes down to the 
 
 Values : `INCOME`, `EXPENSE`
 
+### Amount
+_Amount for the record. Cannot be negative. Rounded to cents. Formatted with no thousands separator and `.` as the decimal separator._
+
+Example : `2093.38`
+
 ### Created at
 _Date and time at which the Transaction is effective_
